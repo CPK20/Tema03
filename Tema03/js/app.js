@@ -16,14 +16,23 @@ console.log("app.js cargado: pulsa «Ejecutar» en cada ejercicio");
 function ejercicio1() {
   console.log("--- Ejercicio 1 · Variables y typeof ---");
 
-  // Ejemplo: una variable y su typeof en la consola
   const edad = 20;   // number
+  const nombre = "Carlos";
+  const esEstudiante = true;
+  const coche = null;
+  let nota;
+  const numeroGrande = 100n;
+  
   console.log("edad =", edad, "→", typeof edad);
+  console.log("nombre =", nombre, "→", typeof nombre);
+  console.log("esEstudiante =", esEstudiante, "→", typeof esEstudiante);
+  console.log("coche =", coche, "→", typeof coche);
+  console.log("nota =", nota, "→", typeof nota);
+  console.log("numeroGrande =", numeroGrande, "→", typeof numeroGrande);
 
-  // TODO: declara una variable de cada tipo que falta: string, boolean, null, undefined y bigint (como 10n).
-  //       const si no va a cambiar; let para al menos una a la que des valor más tarde.
-  // TODO: muestra en la consola el valor y el typeof de cada una, como en el ejemplo.
-  // TODO: da valor a tu variable let y vuelve a mostrar su typeof.
+  nota = 8;
+  console.log("nota =", nota, "→", typeof nota);
+
 }
 
 
