@@ -42,14 +42,32 @@ function ejercicio2() {
   console.log("--- Ejercicio 2 · Conversiones explícitas ---");
 
   // Ejemplo: una conversión, tu predicción y el resultado con su tipo
-  const a = String(123);   // espero [tu predicción]
+  const a = String(123);   // Resultado: "123"
   console.log("String(123) →", a, typeof a);
 
-  // TODO: el resto de conversiones obligatorias, cada una con su «espero …»:
-  //       Number("123"), Number("12abc"), Number(""), Number(true),
-  //       Boolean(0), Boolean("texto") y Boolean("").
-  // TODO: muestra en la consola el resultado y el typeof de cada una.
+  const b = Number("123"); // Resultado: 123
+  console.log('Number("123") →', b, typeof b);
+
+  const c = Number("12abc"); // Resultado: NaN
+  console.log('Number("12abc") →', c, typeof c);
+
+  const d = Number(""); // Resultado: 0
+  console.log('Number("") →', d, typeof d);
+
+  const e = Number(true); // Resultado: 1
+  console.log("Number(true) →", e, typeof e);
+
+  const f = Boolean(0); // Resultado: false
+  console.log("Boolean(0) →", f, typeof f);
+
+  const g = Boolean("texto"); // Resultado: true
+  console.log('Boolean("texto") →', g, typeof g);
+
+  const h = Boolean(""); // Resultado: false
+  console.log('Boolean("") →', h, typeof h);
+
 }
+
 
 
 // Ejercicio 3 · Coerción y comparaciones
