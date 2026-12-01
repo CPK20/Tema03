@@ -1,5 +1,5 @@
 /*
-  Tarea 3 · DWEC · [Tu nombre y apellidos]
+  Tarea 3 · DWEC · Carlos Posadas Kalman
   Variables, tipos y conversiones.
 
   Cómo usar esta plantilla:
@@ -10,6 +10,7 @@
 */
 
 console.log("app.js cargado: pulsa «Ejecutar» en cada ejercicio");
+
 
 
 // Ejercicio 1 · Variables y typeof
@@ -34,6 +35,7 @@ function ejercicio1() {
   console.log("nota =", nota, "→", typeof nota);
 
 }
+
 
 
 // Ejercicio 2 · Conversiones explícitas
@@ -71,39 +73,59 @@ function ejercicio2() {
 
 
 // Ejercicio 3 · Coerción y comparaciones
+
 function ejercicio3() {
   console.log("--- Ejercicio 3 · Coerción y comparaciones ---");
 
-  // Ejemplo: una expresión que mezcla tipos
-  console.log('"5" - 2 →', "5" - 2);   // espero [tu predicción]
+  // Expresiones que mezclan tipos
+  console.log('"5" - 2 →', "5" - 2);
+  console.log('"5" + 2 →', "5" + 2);
+  console.log('"4" * 3 →', "4" * 3);
+  console.log('"10" / 2 →', "10" / 2);
+  console.log('true + 5 →', true + 5);
+  console.log('"Hola" + 10 →', "Hola" + 10);
 
-  // TODO: cinco expresiones más que mezclen tipos (al menos dos inventadas por ti), cada una con su «espero …».
+  // Comparaciones con ==
+  console.log('5 == "5" →', 5 == "5");
+  console.log("0 == false →", 0 == false);
+  console.log("null == undefined →", null == undefined);
 
-  // Ejemplo: la misma pareja comparada con == y con ===
-  console.log('5 == "5" →', 5 == "5");     // espero [tu predicción]
-  console.log('5 === "5" →', 5 === "5");   // espero [tu predicción]
-
-  // TODO: haz lo mismo con 0 y false, y con null y undefined.
+  // Comparaciones con ===
+  console.log('5 === "5" →', 5 === "5");
+  console.log("0 === false →", 0 === false);
+  console.log("null === undefined →", null === undefined);
 }
+
 
 
 // Ejercicio 4 · Tu ficha con plantillas de cadena
 function ejercicio4() {
-  console.log("--- Ejercicio 4 · Tu ficha con plantillas de cadena ---");
+  console.log("--- Ejercicio 4 · Tu ficha personal ---");
 
-  // Tus datos, con const
-  const nombre = "[Tu nombre]";
-  // TODO: ciclo, curso y una afición, también con const.
+  // Datos personales
+  const nombre = "Carlos";
+  const ciclo = "DAW";
+  const curso = "2º";
+  const aficion = "Videojuegos";
 
-  // Un dato que cambia, con let
-  // TODO: por ejemplo, las horas que has estudiado esta semana. Después súmale algo con +=.
+  // Variable que cambia de valor
+  let horasEstudio = 5;
+  horasEstudio += 2;
 
-  // La ficha con plantilla de cadena: backticks (`) y ${ }
-  const ficha = `Soy ${nombre}.`;
-  // TODO: completa la ficha con todos tus datos y muéstrala con alert() y en la consola.
+  // Mensaje con plantilla de cadena
+  const mensaje = `Me llamo ${nombre}, estudio ${curso} de ${ciclo}, mi afición es ${aficion} y esta semana he estudiado ${horasEstudio} horas.`;
 
-  // TODO: escribe la misma ficha concatenando con + en una constante fichaConMas y muéstrala en la consola.
-  // TODO: compara las dos con === y muestra el resultado en la consola: tiene que salir true.
+  alert(mensaje);
+  console.log(mensaje);
 
-  // Recuerda: el error de dar otro valor a una const se provoca en la consola del navegador, no aquí.
+  // Mensaje mediante concatenación
+  const mensajeConcatenado = "Me llamo " + nombre +
+    ", estudio " + curso + " de " + ciclo +
+    ", mi afición es " + aficion +
+    " y esta semana he estudiado " + horasEstudio + " horas.";
+
+  console.log(mensajeConcatenado);
+
+  // Comprobamos si los mensajes son iguales
+  console.log("¿Son iguales?", mensaje === mensajeConcatenado);
 }

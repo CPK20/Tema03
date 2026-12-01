@@ -163,109 +163,343 @@
            · el botón: onclick="ejercicio2()", onclick="ejercicio3()"…
          ============================================================ -->
 
-    <section class="card mb-4 shadow-sm">
+
+
+<section class="card mb-4 shadow-sm">
+
+    <div class="card-header d-flex align-items-center gap-2">
+      <span class="badge text-bg-primary">Ejercicio 2</span>
+      <h2 class="h5 mb-0">Conversiones explícitas</h2>
+    </div>
+
+    <div class="card-body">
+
+      <pre class="bg-dark text-light p-3 rounded small mb-4"><code>function ejercicio2() {
+    console.log("--- Ejercicio 2 · Conversiones explícitas ---");
+
+    const a = String(123); // Resultado: "123"
+    console.log("String(123) →", a, typeof a);
+
+    const b = Number("123"); // Resultado: 123
+    console.log('Number("123") →', b, typeof b);
+
+    const c = Number("12abc"); // Resultado: NaN
+    console.log('Number("12abc") →', c, typeof c);
+
+    const d = Number(""); // Resultado: 0
+    console.log('Number("") →', d, typeof d);
+
+    const e = Number(true); // Resultado: 1
+    console.log("Number(true) →", e, typeof e);
+
+    const f = Boolean(0); // Resultado: false
+    console.log("Boolean(0) →", f, typeof f);
+
+    const g = Boolean("texto"); // Resultado: true
+    console.log('Boolean("texto") →', g, typeof g);
+
+    const h = Boolean(""); // Resultado: false
+    console.log('Boolean("") →', h, typeof h);
+  }
+  </code></pre>
+
+      <div class="table-responsive">
+        <table class="table table-sm table-striped align-middle mb-2">
+          <thead class="table-primary">
+            <tr>
+              <th scope="col">Conversión</th>
+              <th scope="col">Espero</th>
+              <th scope="col">Sale</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">String(123)</th>
+              <td><code>"123"</code></td>
+              <td><code>"123"</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Number("123")</th>
+              <td><code>123</code></td>
+              <td><code>123</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Number("12abc")</th>
+              <td><code>NaN</code></td>
+              <td><code>NaN</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Number("")</th>
+              <td><code>0</code></td>
+              <td><code>0</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Number(true)</th>
+              <td><code>1</code></td>
+              <td><code>1</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Boolean(0)</th>
+              <td><code>false</code></td>
+              <td><code>false</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Boolean("texto")</th>
+              <td><code>true</code></td>
+              <td><code>true</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Boolean("")</th>
+              <td><code>false</code></td>
+              <td><code>false</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <div class="card-footer">
+      <button type="button" class="btn btn-primary" onclick="ejercicio2()">
+        <i class="bi bi-play-fill"></i> Ejecutar ejercicio 2
+      </button>
+      <span class="small text-body-secondary ms-2">
+        El resultado sale en la consola (F12).
+      </span>
+    </div>
+
+</section>
+
+
+
+<section class="card mb-4 shadow-sm">
+
+    <div class="card-header d-flex align-items-center gap-2">
+      <span class="badge text-bg-primary">Ejercicio 3</span>
+      <h2 class="h5 mb-0">Coerción y comparaciones</h2>
+    </div>
+
+    <div class="card-body">
+
+      <pre class="bg-dark text-light p-3 rounded small mb-4"><code>function ejercicio3() {
+    console.log("--- Ejercicio 3 · Coerción y comparaciones ---");
+
+    // Expresiones que mezclan tipos
+    console.log('"5" - 2 →', "5" - 2);
+    console.log('"5" + 2 →', "5" + 2);
+    console.log('"4" * 3 →', "4" * 3);
+    console.log('"10" / 2 →', "10" / 2);
+    console.log('true + 5 →', true + 5);
+    console.log('"Hola" + 10 →', "Hola" + 10);
+
+    // Comparaciones con ==
+    console.log('5 == "5" →', 5 == "5");
+    console.log("0 == false →", 0 == false);
+    console.log("null == undefined →", null == undefined);
+
+    // Comparaciones con ===
+    console.log('5 === "5" →', 5 === "5");
+    console.log("0 === false →", 0 === false);
+    console.log("null === undefined →", null === undefined);
+  }
+  </code></pre>
+
+      <div class="table-responsive">
+        <table class="table table-sm table-striped align-middle mb-2">
+          <thead class="table-primary">
+            <tr>
+              <th scope="col">Expresión</th>
+              <th scope="col">Espero</th>
+              <th scope="col">Sale</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">"5" - 2</th>
+              <td><code>3</code></td>
+              <td><code>3</code></td>
+            </tr>
+            <tr>
+              <th scope="row">"5" + 2</th>
+              <td><code>"52"</code></td>
+              <td><code>"52"</code></td>
+            </tr>
+            <tr>
+              <th scope="row">"4" * 3</th>
+              <td><code>12</code></td>
+              <td><code>12</code></td>
+            </tr>
+            <tr>
+              <th scope="row">"10" / 2</th>
+              <td><code>5</code></td>
+              <td><code>5</code></td>
+            </tr>
+            <tr>
+              <th scope="row">true + 5</th>
+              <td><code>6</code></td>
+              <td><code>6</code></td>
+            </tr>
+            <tr>
+              <th scope="row">"Hola" + 10</th>
+              <td><code>"Hola10"</code></td>
+              <td><code>"Hola10"</code></td>
+            </tr>
+            <tr>
+              <th scope="row">5 == "5"</th>
+              <td><code>true</code></td>
+              <td><code>true</code></td>
+            </tr>
+            <tr>
+              <th scope="row">0 == false</th>
+              <td><code>true</code></td>
+              <td><code>true</code></td>
+            </tr>
+            <tr>
+              <th scope="row">null == undefined</th>
+              <td><code>true</code></td>
+              <td><code>true</code></td>
+            </tr>
+            <tr>
+              <th scope="row">5 === "5"</th>
+              <td><code>false</code></td>
+              <td><code>false</code></td>
+            </tr>
+            <tr>
+              <th scope="row">0 === false</th>
+              <td><code>false</code></td>
+              <td><code>false</code></td>
+            </tr>
+            <tr>
+              <th scope="row">null === undefined</th>
+              <td><code>false</code></td>
+              <td><code>false</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="small mb-0">
+        <strong>Coerción:</strong> Cuando utilizamos el operador +
+        con una cadena y un número, JavaScript los une como texto.
+        Con la resta, la multiplicación y la división intenta
+        convertir los valores a números.
+      </p>
+
+      <p class="small mb-0">
+        <strong>Comparaciones:</strong> Es más seguro utilizar ===
+        porque compara los valores sin convertir sus tipos.
+      </p>
+
+    </div>
+
+    <div class="card-footer">
+      <button type="button" class="btn btn-primary" onclick="ejercicio3()">
+        <i class="bi bi-play-fill"></i> Ejecutar ejercicio 3
+      </button>
+      <span class="small text-body-secondary ms-2">
+        El resultado sale en la consola (F12).
+      </span>
+    </div>
+
+</section>
+
+
+<section class="card mb-4 shadow-sm">
 
   <div class="card-header d-flex align-items-center gap-2">
-    <span class="badge text-bg-primary">Ejercicio 2</span>
-    <h2 class="h5 mb-0">Conversiones explícitas</h2>
+    <span class="badge text-bg-primary">Ejercicio 4</span>
+    <h2 class="h5 mb-0">Tu ficha con plantillas de cadena</h2>
   </div>
 
   <div class="card-body">
 
-    <pre class="bg-dark text-light p-3 rounded small mb-4"><code>function ejercicio2() {
-  console.log("--- Ejercicio 2 · Conversiones explícitas ---");
+    <pre class="bg-dark text-light p-3 rounded small mb-4"><code>function ejercicio4() {
+  console.log("--- Ejercicio 4 · Tu ficha personal ---");
 
-  const a = String(123); // Resultado: "123"
-  console.log("String(123) →", a, typeof a);
+  // Datos personales
+  const nombre = "Carlos";
+  const ciclo = "DAW";
+  const curso = "2º";
+  const aficion = "Videojuegos";
 
-  const b = Number("123"); // Resultado: 123
-  console.log('Number("123") →', b, typeof b);
+  // Variable que cambia de valor
+  let horasEstudio = 5;
+  horasEstudio += 2;
 
-  const c = Number("12abc"); // Resultado: NaN
-  console.log('Number("12abc") →', c, typeof c);
+  // Mensaje con plantilla de cadena
+  const mensaje = `Me llamo ${nombre}, estudio ${curso} de ${ciclo}, mi afición es ${aficion} y esta semana he estudiado ${horasEstudio} horas.`;
 
-  const d = Number(""); // Resultado: 0
-  console.log('Number("") →', d, typeof d);
+  alert(mensaje);
+  console.log(mensaje);
 
-  const e = Number(true); // Resultado: 1
-  console.log("Number(true) →", e, typeof e);
+  // Mensaje mediante concatenación
+  const mensajeConcatenado = "Me llamo " + nombre +
+    ", estudio " + curso + " de " + ciclo +
+    ", mi afición es " + aficion +
+    " y esta semana he estudiado " + horasEstudio + " horas.";
 
-  const f = Boolean(0); // Resultado: false
-  console.log("Boolean(0) →", f, typeof f);
+  console.log(mensajeConcatenado);
 
-  const g = Boolean("texto"); // Resultado: true
-  console.log('Boolean("texto") →', g, typeof g);
-
-  const h = Boolean(""); // Resultado: false
-  console.log('Boolean("") →', h, typeof h);
-}</code></pre>
+  // Comprobamos si los mensajes son iguales
+  console.log("¿Son iguales?", mensaje === mensajeConcatenado);
+}
+</code></pre>
 
     <div class="table-responsive">
       <table class="table table-sm table-striped align-middle mb-2">
         <thead class="table-primary">
           <tr>
-            <th scope="col">Conversión</th>
+            <th scope="col">Expresión</th>
             <th scope="col">Espero</th>
             <th scope="col">Sale</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">String(123)</th>
-            <td><code>"123"</code></td>
-            <td><code>"123"</code></td>
+            <th scope="row">horasEstudio</th>
+            <td><code>7</code></td>
+            <td><code>7</code></td>
           </tr>
           <tr>
-            <th scope="row">Number("123")</th>
-            <td><code>123</code></td>
-            <td><code>123</code></td>
-          </tr>
-          <tr>
-            <th scope="row">Number("12abc")</th>
-            <td><code>NaN</code></td>
-            <td><code>NaN</code></td>
-          </tr>
-          <tr>
-            <th scope="row">Number("")</th>
-            <td><code>0</code></td>
-            <td><code>0</code></td>
-          </tr>
-          <tr>
-            <th scope="row">Number(true)</th>
-            <td><code>1</code></td>
-            <td><code>1</code></td>
-          </tr>
-          <tr>
-            <th scope="row">Boolean(0)</th>
-            <td><code>false</code></td>
-            <td><code>false</code></td>
-          </tr>
-          <tr>
-            <th scope="row">Boolean("texto")</th>
+            <th scope="row">mensaje === mensajeConcatenado</th>
             <td><code>true</code></td>
             <td><code>true</code></td>
-          </tr>
-          <tr>
-            <th scope="row">Boolean("")</th>
-            <td><code>false</code></td>
-            <td><code>false</code></td>
           </tr>
         </tbody>
       </table>
     </div>
 
+    <p class="small">
+      <strong>Plantillas de cadena:</strong> Permiten introducir
+      variables dentro de un texto sin tener que utilizar
+      el operador + continuamente.
+    </p>
+
+    <div class="alert alert-danger mb-0" role="alert">
+      <strong>Error al modificar una constante:</strong>
+      <p class="mb-2">
+        <code>Uncaught TypeError: Assignment to constant variable.</code>
+      </p>
+      <p class="mb-0">
+        Este error aparece porque una variable declarada con
+        const no puede recibir otro valor después de declararla.
+      </p>
+    </div>
+
   </div>
 
   <div class="card-footer">
-    <button type="button" class="btn btn-primary" onclick="ejercicio2()">
-      <i class="bi bi-play-fill"></i> Ejecutar ejercicio 2
+    <button type="button" class="btn btn-primary" onclick="ejercicio4()">
+      <i class="bi bi-play-fill"></i> Ejecutar ejercicio 4
     </button>
     <span class="small text-body-secondary ms-2">
-      El resultado sale en la consola (F12).
+      El resultado sale en la consola y en una ventana emergente.
     </span>
   </div>
 
 </section>
+
+
 
   </main>
 
