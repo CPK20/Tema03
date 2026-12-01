@@ -18,35 +18,47 @@
 
 <img src="capturas/a-pagina.png" alt="La página entera con mi nombre en la navbar" width="600">
 
-[Qué se ve: tu nombre en la navbar, las cuatro cards y los fallos de predicción marcados.]
+En esta captura se muestra la página completa de la práctica, con mi nombre, los cuatro ejercicios, sus tablas de resultados y los botones para ejecutarlos.
 
 ### b) Consola del ejercicio 1
 
 ![Consola del ejercicio 1](capturas/b-consola-ej1.png)
+<img src="capturas/b-consola-ej1.png" alt="La página entera con mi nombre en la navbar" width="600">
 
-[Qué se ve, en una o dos líneas.]
+Se muestran los valores y tipos de las variables utilizando typeof. También se comprueba cómo cambia el tipo de la variable nota cuando le asignamos un valor.
 
 ### c) Consola del ejercicio 2
 
 ![Consola del ejercicio 2](capturas/c-consola-ej2.png)
+<img src="capturas/c-consola-ej2.png" alt="La página entera con mi nombre en la navbar" width="600">
 
-[Qué se ve, en una o dos líneas.]
+En este ejercicio se realizan ocho conversiones utilizando Number(), String() y Boolean(). En la consola podemos comprobar el resultado y el tipo de cada conversión.
 
 ### d) Consola del ejercicio 3
 
 ![Consola del ejercicio 3](capturas/d-consola-ej3.png)
+<img src="capturas/d-consola-ej3.png" alt="La página entera con mi nombre en la navbar" width="600">
 
-[Qué se ve, en una o dos líneas.]
+Se muestran los resultados de las operaciones que mezclan distintos tipos de datos y se comprueba la diferencia entre las comparaciones con == y ===.
 
 ### e) Consola del ejercicio 4, con el error de la const
 
 ![Consola del ejercicio 4 con el error de la const](capturas/e-consola-ej4.png)
+<img src="capturas/e-consola-ej4.png" alt="La página entera con mi nombre en la navbar" width="600">
 
-[Qué se ve, en una o dos líneas.]
+Se muestra mi ficha personal utilizando una plantilla de cadena y la concatenación. Ambos mensajes son iguales. También se muestra el error que aparece al intentar cambiar el valor de una constante.
 
 ## Reflexión
 
-[De 5 a 8 líneas: ¿qué conversiones te resultaron más intuitivas y cuáles te sorprendieron? Pon ejemplos concretos de tus tablas.]
+## Reflexión
+
+- La conversión de texto a número me ha resultado fácil de entender.
+- Me ha sorprendido que Number("") devuelva 0.
+- He aprendido que Number("12abc") devuelve NaN porque no se puede convertir toda la cadena a número.
+- También he comprobado que typeof null devuelve object por un error histórico de JavaScript.
+- He entendido que el operador + puede concatenar texto en lugar de sumar.
+- Ahora entiendo por qué es mejor utilizar === para evitar conversiones inesperadas.
+- Las plantillas de cadena me parecen más cómodas que la concatenación con +.
 
 ## Fuentes
 
